@@ -1,0 +1,26 @@
+# Local Cadence / simulator outputs
+*.log
+*.lck
+*.lock
+*.cdslck
+psf/
+psfbin/
+spectre.out
+simulation/
+# Local technology files and raw design exports
+pdk/
+PDK/
+*.oa
+*.raw
+# Credentials and local configuration
+.env
+.env.*
+*.key
+*.pem
+# Local documents pending publication review
+*.pdf
+*.pptx
+*.docx
+# OS artifacts
+.DS_Store
+Thumbs.db
